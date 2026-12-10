@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<title>CFE 101 MODULE 2 L1–L3</title>
+<style>
+:root{--pink:#f05b9b;--deep:#bd3977;--ink:#553348;--muted:#956b82;--line:#f4c9dc;--bg:#fff7fb}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#fff7fb 0%,#fff0f7 52%,#fff9e9 100%);color:var(--ink);font:16px "Trebuchet MS",Arial,sans-serif;min-height:100vh}
+header{padding:17px 7%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;background:#fffafd;border-bottom:2px solid #f8d5e4}
+.logo{text-align:center;font-family:"Fredoka","Trebuchet MS",sans-serif;font-size:17px;line-height:1.2;font-weight:700;letter-spacing:.4px;color:#d94d8b;background:linear-gradient(135deg,#ffe2ef,#fff0f7);padding:10px 16px;border:1px solid #f8c7dc;border-radius:17px;box-shadow:0 4px 10px #d94d8b18;transform:rotate(-1deg)}
+.logo span{display:block;width:100%;margin:3px auto 0;padding:0;text-align:center;text-indent:0}
+.tag{margin-left:0;color:#bd3977;font-family:"Fredoka","Trebuchet MS",sans-serif;font-size:14px;line-height:1.5;text-align:center;max-width:680px}
+.tag em{display:block;margin-top:2px;font-family:"Trebuchet MS",Arial,sans-serif;font-size:12px;font-style:normal;color:#956b82}
+main{max-width:850px;margin:58px auto;padding:0 22px}
+.hero{text-align:center;margin-bottom:26px}
+h1{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;text-align:center;font-family:"Fredoka","Trebuchet MS",sans-serif;font-size:clamp(35px,6.5vw,54px);font-weight:700;letter-spacing:.2px;line-height:1.16;margin:0 0 10px;color:#d94d8b;text-shadow:2px 3px 0 #ffe0ed,0 5px 14px #d94d8b20}
+h1 span{display:block;width:100%;margin:0 auto;padding:0;text-align:center;text-indent:0;font-family:"Pacifico","Brush Script MT",cursive;font-size:.78em;font-weight:400;letter-spacing:1px;color:#ed79aa;text-shadow:1px 2px 0 #ffe0ed}
+.subtitle{color:var(--muted);margin:0}
+.search-wrap{display:flex;align-items:center;border:2px solid #f3bfd5;border-radius:30px;padding:5px 8px 5px 18px;background:white;box-shadow:0 7px 18px #d85a9418}
+.search-wrap:focus-within,.search-wrap:hover{border-color:#ed83b1;box-shadow:0 8px 22px #d85a9425}
+.search-wrap input{border:0;outline:0;flex:1;min-width:0;font-size:17px;padding:12px 8px;background:transparent;color:var(--ink)}
+.search-icon{color:#e16a9d;font-size:22px}
+button{border:0;cursor:pointer;font-family:inherit}
+.search-btn{background:linear-gradient(135deg,#f06ba5,#d94d8b);color:white;border-radius:23px;padding:11px 20px;font-size:14px;font-weight:700;margin-left:8px;box-shadow:0 3px 8px #d94d8b33}
+.search-btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:19px 0 35px}
+.chip{background:#ffe4ef;color:#a43d70;border:1px solid #f8c7dc;border-radius:20px;padding:9px 14px;font-size:13px;font-weight:600}
+.chip:nth-child(3n+2){background:#fff0d9;color:#98632d;border-color:#f7dfb9}
+.chip:nth-child(3n){background:#f0e8ff;color:#7555a1;border-color:#dfd0fa}
+.chip:hover{filter:brightness(.97);transform:translateY(-1px)}
+.meta{font-size:13px;color:var(--muted);margin:18px 0}
+.result{padding:18px;margin:13px 0;border:1.5px solid #f5cadd;border-radius:17px;background:#fffafd;box-shadow:0 4px 12px #d85a9410}
+.result:nth-of-type(2n){background:#fffdf8;border-color:#f4dfc2}
+.result .url{font-size:12px;color:#c45489;margin-bottom:7px;font-weight:700}
+.result h2{font-size:19px;font-weight:800;color:#b9437b;margin:0 0 8px}
+.result p{font-size:14px;line-height:1.65;color:#76566a;margin:0}
+.empty{text-align:center;color:var(--muted);padding:30px 10px;background:#fffafd;border:1px dashed #efb8d0;border-radius:18px}
+footer{text-align:center;color:#a47d92;font-size:12px;padding:30px}
+.creator-mark{display:inline-block;margin-left:9px;padding:4px 9px;border-radius:14px;background:#ffe3ef;color:#bd3977;font-weight:700;letter-spacing:.2px}
+.watermark{position:fixed;right:15px;bottom:12px;z-index:5;pointer-events:none;opacity:.55;color:#bd3977;background:#fff7fbcc;border:1px solid #f4c9dc;border-radius:18px;padding:7px 12px;font-size:11px;font-weight:700;letter-spacing:.5px;box-shadow:0 2px 8px #bd397722}
+@media(max-width:560px){main{margin:42px auto}.search-btn{padding:10px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">CFE 101 MODULE 2<span>L1–L3</span></div>
+  <div class="tag">“If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault.”<em>— James 1:5</em></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>CFE 101 MODULE 2<span>L1–L3 ♡</span></h1>
+    <p class="subtitle">A little study corner for our CFE 101 lessons ♡</p>
+  </section>
+  <form class="search-wrap" id="searchForm">
+    <span class="search-icon">⌕</span>
+    <input id="query" type="search" placeholder="Search Abraham, Moses, Jeremiah, Job..." aria-label="Search topics">
+    <button class="search-btn" type="submit">Search</button>
+  </form>
+  <div class="quick" aria-label="Popular searches">
+    <button class="chip" data-q="Abraham">Abraham</button>
+    <button class="chip" data-q="Moses">Moses</button>
+    <button class="chip" data-q="Jeremiah">Jeremiah</button>
+    <button class="chip" data-q="Jonah">Jonah</button>
+    <button class="chip" data-q="Job">Job</button>
+    <button class="chip" data-q="Ecclesiastes">Ecclesiastes</button>
+    <button class="chip" data-q="Ten Commandments">Ten Commandments</button>
+  </div>
+  <div id="results" aria-live="polite">
+    <p class="empty">Type a topic above or choose one of the suggested searches.</p>
+  </div>
+</main>
+<footer>Made for reviewing CFE 101 lessons ♡ <strong>— B. Garcillan</strong></footer>
+
+<script>
+const lessons = [
+ {title:"Abraham's Call and His Covenant with God",tags:"abraham call covenant genesis promise descendants faith sarai sarah canaan circumcision stars father nations",text:"In Genesis, God called Abram to leave his country, his relatives, and his father's household and travel to a land that God would show him. God promised to make him into a great nation, bless him, make his name great, and make him a blessing to others. God also promised that all the families of the earth would be blessed through him. Later, God made a covenant with Abraham and promised him many descendants, even though he and Sarah were already old and had no child. Abraham responded by trusting God's promise and continuing his journey in faith.",extra:"This story is important because it introduces God's special relationship with Abraham and his descendants. The covenant shows that God takes the initiative, makes promises, and remains faithful. Abraham's response also gives an example of trusting God even when the future is uncertain.",reference:"Genesis 12:1–3; Genesis 15; Genesis 17"},
+ {title:"Moses' Call and the Covenant at Mount Sinai",tags:"moses exodus egypt israelites mount sinai covenant ten commandments pharaoh slavery burning bush holy nation",text:"The Israelites were suffering under slavery in Egypt, and God heard their cries for help. God appeared to Moses in the burning bush and called him to return to Egypt and lead the people out of slavery. Moses was unsure of himself, but God assured him that He would be with him. After the Israelites left Egypt, they came to Mount Sinai. There, God offered them a covenant and called them to become His treasured possession, a kingdom of priests, and a holy nation. The people agreed to follow what God commanded, and the Ten Commandments became an important guide for their life as God's people.",extra:"The story connects God's saving action with the responsibility of the people. God rescued the Israelites, established a covenant with them, and gave them teachings to guide how they should live and relate to Him and one another.",reference:"Exodus 3:1–12; Exodus 19–20"},
+ {title:"Jeremiah's Call and God's Promise to Save His People",tags:"jeremiah prophet call young nations judah babylon promise afraid mouth before birth almond branch",text:"Jeremiah 1 describes how the word of the Lord came to Jeremiah. God told him that He had known and consecrated him before he was born and appointed him as a prophet to the nations. Jeremiah answered that he did not know how to speak because he was only a youth. God told him not to say that he was too young and commanded him to go where he was sent and speak what he was told. God touched Jeremiah's mouth and promised to put His words there. He also assured Jeremiah that He would be with him.",extra:"Jeremiah's calling teaches that a person's age or feelings of inadequacy do not automatically prevent them from serving God. The prophet's task was to deliver God's message faithfully, even when the mission would be challenging.",reference:"Jeremiah 1:4–10"},
+ {title:"Jonah's Call, Disobedience, and God's Message to Nineveh",tags:"jonah prophet nineveh disobedience tarshish storm repentance mercy fish sailors prayer",text:"God commanded Jonah to go to Nineveh and speak against the wickedness of the city. Instead of obeying, Jonah went in the opposite direction and boarded a ship bound for Tarshish. A violent storm threatened the ship, and Jonah eventually admitted that he was fleeing from the Lord. After the events at sea, Jonah received God's command again and went to Nineveh. He announced the message God gave him, and the people believed, fasted, and turned away from their evil behavior. God saw their repentance and did not bring the destruction that had been announced.",extra:"Jonah's story explores obedience, second chances, repentance, and God's mercy. It also challenges readers to consider whether they are willing to share God's message and to accept that God's compassion can extend to people they might not expect.",reference:"Jonah 1–3"},
+ {title:"Job's Piety, Response, and God's Blessings",tags:"job suffering faith trust patience friends blessings restoration upright blameless satan loss wisdom",text:"The Book of Job introduces Job as a blameless and upright man who feared God and turned away from evil. He had a large family and many possessions, but he experienced severe losses and physical suffering. Job's friends tried to explain his situation, often assuming that suffering must be the result of wrongdoing. Job questioned why he was suffering and expressed his pain honestly. In the end, God spoke to Job and reminded him of the limits of human understanding. Job acknowledged God's greatness, and the story concludes with his restoration.",extra:"The book does not give a simple explanation for every experience of suffering. Instead, it invites readers to reflect on faith, honesty before God, human limitations, and the mystery of God's wisdom. Job's story reminds readers that suffering should not automatically be treated as proof that a person has done something wrong.",reference:"Job 1–2; Job 38–42"},
+ {title:"Ecclesiastes: No One Can Determine the Right Time to Act",tags:"ecclesiastes time seasons life meaning wisdom work death joy qoheleth vanity hebel",text:"The Book of Ecclesiastes reflects on human life, work, pleasure, wisdom, and the passing of time. It recognizes that people cannot control every event or fully understand everything that happens. Ecclesiastes 3 presents a series of contrasts: a time to be born and a time to die, a time to plant and a time to uproot, a time to weep and a time to laugh, and a time to mourn and a time to dance. These reflections encourage readers to recognize that life has different seasons and that human plans have limits.",extra:"The book invites people to think carefully about what truly matters. It reminds readers to appreciate the good things they receive, do what is good, and remember God rather than believing that wealth, work, or achievements can provide complete control over life.",reference:"Ecclesiastes 1–3; Ecclesiastes 12"},
+ {title:"The Three Parts of the Old Testament: Torah, Nevi'im, and Ketuvim",tags:"torah neviim ketuvim writings prophets five books moses hebrew bible tanakh law teaching",text:"The Hebrew Scriptures are commonly arranged into three main sections. Torah means Law or Teaching and contains the first five books, traditionally associated with Moses. It tells about creation, the ancestors of Israel, the Exodus, the covenant, and the laws given to the people. Nevi'im means Prophets and includes books about Israel's history as well as the messages of the prophets. Ketuvim means Writings and includes poetry, prayers, wisdom literature, and other writings.",extra:"Remember the three terms by their basic meanings: Torah — Teaching or Law; Nevi'im — Prophets; Ketuvim — Writings. Together, these divisions are often called the Tanakh, the Hebrew Bible.",reference:"Hebrew Bible / Tanakh"},
+ {title:"Church Teaching: God's Covenant and Journey with His People",tags:"church teaching covenant salvation abraham moses israel people god old testament faithfulness chosen people",text:"The Old Testament shows God's relationship with His people through important events and covenants. God called Abraham and promised to make him a great nation and a source of blessing. Later, God heard the suffering of the Israelites in Egypt and called Moses to lead them to freedom. At Mount Sinai, God established a covenant with the people and gave them commandments to guide their life. These stories show a continuing journey in which God calls, guides, saves, and teaches His people.",extra:"A central idea in these lessons is God's faithfulness. The people are invited to respond through trust, obedience, and faithfulness to the covenant. These events also form part of the larger biblical story of God's plan of salvation.",reference:"Genesis 12; Exodus 3; Exodus 19–20"},
+ {title:"The Role of the Prophets",tags:"prophets prophecy prophet message covenant conversion hope fidelity",text:"Prophets were called by God to speak His word, interpret the people's situation in the light of God, and call people back to the covenant. Their message emphasized conversion, hope, and faithfulness to the Lord."},
+ {title:"The Wisdom Literature and Everyday Life",tags:"wisdom job proverbs sirach qoheleth psalms daily life",text:"The Wisdom Literature offers guidance for ordinary daily living. It teaches people to seek wisdom, avoid evil, respond gently, act justly, and recognize God's presence. The book of Job also explores suffering and the limits of human understanding."}
+];
+const form=document.getElementById('searchForm'), input=document.getElementById('query'), results=document.getElementById('results');
+function search(q){
+ const term=q.trim().toLowerCase();
+ if(!term){results.innerHTML='<p class="empty">Please enter a topic to search.</p>';return}
+ const words=term.split(/\s+/);
+ const found=lessons.map(item=>{
+   const hay=(item.title+' '+item.tags+' '+item.text+' '+(item.extra||'')+' '+(item.reference||'')).toLowerCase();
+   let score=words.reduce((n,w)=>n+(hay.includes(w)?1:0),0);
+   if(item.title.toLowerCase().includes(term)) score+=3;
+   return {...item,score};
+ }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
+ if(!found.length){results.innerHTML='<p class="empty">No matching lesson found. Try a topic such as Abraham, Moses, Jonah, Job, or the Ten Commandments.</p>';return}
+ results.innerHTML=`<div class="meta">About ${found.length} lesson${found.length===1?'':'s'} found for <b>${escapeHtml(q)}</b></div>`+
+ found.map(item=>`<article class="result"><div class="url">CFE 101 · Learning module · ${escapeHtml(item.reference||'Study notes')}</div><h2>${escapeHtml(item.title)}</h2><p>${escapeHtml(item.text)}${item.extra?' '+escapeHtml(item.extra):''}</p><p style="margin-top:9px;color:#a05b80"><b>Related reading:</b> ${escapeHtml(item.reference||'See your CFE 101 learning material')}</p></article>`).join('');
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+form.addEventListener('submit',e=>{e.preventDefault();search(input.value)});
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.q;search(input.value)}));
+</script>
+</body>
+</html>
